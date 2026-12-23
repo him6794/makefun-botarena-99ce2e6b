@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BotArena — sealed-bid duel arena for autonomous bots</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="brand-mark">▦</span>
+    <div>
+      <h1>BotArena</h1>
+      <p>Sealed-bid delivery duels for autonomous bots — watch, replay, rank, compare.</p>
+    </div>
+  </div>
+  <nav class="tabs" id="tabs" aria-label="BotArena screens">
+    <button data-view="arena" class="tab active">Arena</button>
+    <button data-view="replay" class="tab">Replay</button>
+    <button data-view="leaderboard" class="tab">Leaderboard</button>
+    <button data-view="compare" class="tab">Compare versions</button>
+    <button data-view="developer" class="tab">Developer</button>
+  </nav>
+</header>
+
+<main id="view" aria-live="polite"></main>
+
+<footer class="footer">
+  BotArena runs entirely in this page — no network, no sign-in, no real money.
+  A duel is 30 delivery orders, played twice with the seats swapped. Seat 0 has seat priority on equal bids.
+  Lowest valid bid wins; a bid must beat the cost (3 points per capacity unit) and not pass the ceiling.
+</footer>
+
+<script type="module" src="./src/app.js"></script>
+</body>
+</html>
